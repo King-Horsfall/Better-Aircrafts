@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+._*
+
+# Python environments and generated caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+build/
+dist/
+
+# Local credentials and configuration
+.env
+.env.*
+!.env.example
+.aws/
+*.pem
+*.key
+
+# Bundled copies of project snapshots
+Programmable_Aircraft_Project*.zip
